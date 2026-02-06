@@ -21,7 +21,7 @@ const Home = () => {
 
         <div className="flex justify-center gap-4 mt-6">
           <button
-            onClick={() => navigate("/love")}
+            onClick={() => navigate("/secret")}
             className="px-5 py-2 bg-lime-500 hover:bg-black transition-all duration-200 text-white rounded-lg shadow-md"
           >
             Yes ❤️

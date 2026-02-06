@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
+import Secret from "./pages/Secret";
 import Love from "./pages/Love";
 
 function App() {
@@ -7,6 +8,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/secret" element={<Secret />} />
         <Route path="/love" element={<Love />} />
       </Routes>
     </BrowserRouter>
